@@ -65,6 +65,12 @@ Compared with flagging everyone, the model saves about Rs 164 per customer (abou
 - **Predict page:** enter a customer's details to get the churn probability, a risk level, and a chart of the factors pushing the risk up or down.
 - **Dashboard page:** churn rate by contract, internet service, payment method, tenure group and more, plus the monthly revenue lost to churn.
 
+## Notebooks
+
+| Notebook | Contents |
+|---|---|
+| [01_data_and_eda.ipynb](notebooks/01_data_and_eda.ipynb) | Problem definition, data checks, exploratory analysis |
+| [02_preprocessing_modeling_shap.ipynb](notebooks/02_preprocessing_modeling_shap.ipynb) | Preprocessing pipeline, model comparison, cost-based threshold, SHAP explanations |
 ## Project structure
 
 ## Run locally
@@ -91,3 +97,4 @@ On macOS or Linux, activate with `source venv/bin/activate`. The saved model nee
 ## Tech stack
 
 Python, pandas, NumPy, scikit-learn, SHAP, Matplotlib, Seaborn, Streamlit, Git and GitHub.
+
