@@ -73,6 +73,20 @@ Compared with flagging everyone, the model saves about Rs 164 per customer (abou
 | [02_preprocessing_modeling_shap.ipynb](notebooks/02_preprocessing_modeling_shap.ipynb) | Preprocessing pipeline, model comparison, cost-based threshold, SHAP explanations |
 ## Project structure
 
+```text
+churn-prediction/
+  app/
+    app.py              # prediction form and SHAP explanation
+    explain.py          # SHAP helper functions
+    pages/
+      1_Dashboard.py    # churn dashboard
+  data/                 # Telco CSV
+  models/               # saved pipeline and threshold
+  notebooks/            # analysis notebooks
+  src/                  # helper scripts
+  requirements.txt
+  README.md
+```
 ## Run locally
 
 ```powershell
@@ -97,4 +111,5 @@ On macOS or Linux, activate with `source venv/bin/activate`. The saved model nee
 ## Tech stack
 
 Python, pandas, NumPy, scikit-learn, SHAP, Matplotlib, Seaborn, Streamlit, Git and GitHub.
+
 
